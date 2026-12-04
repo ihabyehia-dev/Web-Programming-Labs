@@ -1,5 +1,7 @@
 # Web Programming Lab - Coffee Counter and Study Vibes
 
+[All web programming labs](../README.md)
+
 Two beginner JavaScript exercises showing how HTML and JavaScript respond to user input.
 
 ## Pages
