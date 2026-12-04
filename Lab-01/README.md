@@ -1,5 +1,7 @@
 # Web Programming Lab 1 - HTML Basics
 
+[All web programming labs](../README.md)
+
 My first HTML exercises for learning how a web page is structured.
 
 ## What I practiced
