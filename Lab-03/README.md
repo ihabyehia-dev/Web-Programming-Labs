@@ -1,5 +1,7 @@
 # Web Programming Lab - ByteShop Electronics
 
+[All web programming labs](../README.md)
+
 A simple HTML exercise that presents a fictional electronics shop.
 
 ## Page features
