@@ -1,5 +1,7 @@
 # Kaak & Code - Café Website
 
+[All web programming labs](../README.md)
+
 A small student project for practicing HTML, CSS and JavaScript with a Lebanese café theme.
 
 ## Features
