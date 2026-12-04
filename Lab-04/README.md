@@ -1,5 +1,7 @@
 # Web Programming Lab - HTML Lists and Gallery
 
+[All web programming labs](../README.md)
+
 A collection of early HTML exercises.
 
 ## Pages
