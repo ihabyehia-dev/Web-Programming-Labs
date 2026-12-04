@@ -1,5 +1,7 @@
 # Web Programming Lab - Athlete Profile Page
 
+[All web programming labs](../README.md)
+
 An HTML/CSS practice page about HYROX athlete Amir Yehia.
 
 ## What it demonstrates
