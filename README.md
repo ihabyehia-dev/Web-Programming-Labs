@@ -4,14 +4,14 @@ HTML, CSS and JavaScript coursework from Beirut Arab University. Every lab keeps
 
 ## Lab index
 
-| Lab | Topic | Original repository |
-| --- | --- | --- |
-| [Lab 01](Lab-01/) | HTML basics | [Original](https://github.com/ihabyehia-dev/web1) |
-| [Lab 02](Lab-02/) | HTML and CSS profile | [Original](https://github.com/ihabyehia-dev/web2) |
-| [Lab 03](Lab-03/) | Electronics shop | [Original](https://github.com/ihabyehia-dev/web3) |
-| [Lab 04](Lab-04/) | Lists and image gallery | [Original](https://github.com/ihabyehia-dev/web4) |
-| [Lab 05](Lab-05/) | Cafe website | [Original](https://github.com/ihabyehia-dev/web5.cafe) |
-| [Lab 06](Lab-06/) | JavaScript interactions | [Original](https://github.com/ihabyehia-dev/web6) |
+| Lab | Topic |
+| --- | --- |
+| [Lab 01](Lab-01/) | HTML basics |
+| [Lab 02](Lab-02/) | HTML and CSS profile |
+| [Lab 03](Lab-03/) | Electronics shop |
+| [Lab 04](Lab-04/) | Lists and image gallery |
+| [Lab 05](Lab-05/) | Cafe website |
+| [Lab 06](Lab-06/) | JavaScript interactions |
 
 ## Using the exercises
 
@@ -19,7 +19,7 @@ Open the relevant HTML file in a browser. Keep companion stylesheets, scripts an
 
 ## About this collection
 
-These are university learning exercises, not production applications. The collection contains consolidated file snapshots. The original repositories remain available for their individual commit histories. Original non-README files were checked against their source repositories by Git blob hash; the consolidation does not imply that every exercise has been rebuilt or tested.
+These are university learning exercises, not production applications. The collection contains consolidated file snapshots. The original repositories have been retired; their Git histories have been backed up locally. Original non-README files were checked against their source repositories by Git blob hash; the consolidation does not imply that every exercise has been rebuilt or tested.
 
 ## Other university coursework
 
